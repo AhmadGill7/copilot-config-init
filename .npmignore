@@ -1,0 +1,43 @@
+# Source files
+src/
+tsconfig.json
+
+# Tests
+**/*.test.ts
+**/*.spec.ts
+jest.config.js
+
+# Development files
+.vscode/
+.github/
+.git/
+.gitignore
+
+# Documentation (keep README.md)
+CONTRIBUTING.md
+DEVELOPMENT.md
+PROJECT_STATUS.md
+UPDATES.md
+GETTING_STARTED.md
+what i want to make.md
+
+# Build tools
+.eslintrc.js
+.prettierrc
+.editorconfig
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+
+# Lock files (users will generate their own)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock

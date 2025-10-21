@@ -128,11 +128,11 @@ A production-ready npm package that automatically generates context-aware instru
   ```bash
   npm link
   cd /tmp && mkdir test && cd test
-  ai-agent-init init --template react-vite
+  ai-stack-init init --template react-vite
   ```
 
 - [ ] Check npm name availability:
-  - Visit https://www.npmjs.com/package/ai-agent-init
+  - Visit https://www.npmjs.com/package/ai-stack-init
   - If taken, choose alternative name
 
 ### Publishing Steps
@@ -167,7 +167,7 @@ npm publish --access public
 
 ### Workflow
 
-1. Developer runs: `npx ai-agent-init init`
+1. Developer runs: `npx ai-stack-init init`
 2. Tool analyzes project (or bootstraps new one)
 3. Generates AI instruction files
 4. Creates documentation

@@ -260,5 +260,5 @@ function displayNextSteps(): void {
   console.log(chalk.gray('  2. Check the documentation in the /docs folder'));
   console.log(chalk.gray('  3. Open your project in your AI-powered IDE'));
   console.log(chalk.gray('  4. Start coding with enhanced AI assistance!\n'));
-  console.log(chalk.cyan('💡 Tip: Run') + chalk.yellow(' ai-agent-init analyze ') + chalk.cyan('to re-analyze your project anytime.\n'));
+  console.log(chalk.cyan('💡 Tip: Run') + chalk.yellow(' ai-stack-init analyze ') + chalk.cyan('to re-analyze your project anytime.\n'));
 }

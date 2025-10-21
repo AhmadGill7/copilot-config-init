@@ -2,12 +2,12 @@
 
 **AI Agent Project Assistant** - Automatically generate context-aware instructions and guidelines for AI coding assistants like GitHub Copilot, Cursor AI, VS Code Copilot, and more.
 
-[![npm version](https://badge.fury.io/js/ai-agent-init.svg)](https://www.npmjs.com/package/ai-agent-init)
+[![npm version](https://badge.fury.io/js/ai-stack-init.svg)](https://www.npmjs.com/package/ai-stack-init)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🎯 Overview
 
-`ai-agent-init` is an npm package that enhances AI-powered development by automatically analyzing your project and generating tailored instructions that help AI assistants better understand your codebase, follow your coding standards, and maintain consistency.
+`ai-stack-init` is an npm package that enhances AI-powered development by automatically analyzing your project and generating tailored instructions that help AI assistants better understand your codebase, follow your coding standards, and maintain consistency.
 
 ### Key Features
 
@@ -24,13 +24,13 @@
 ### Global Installation
 
 ```bash
-npm install -g ai-agent-init
+npm install -g ai-stack-init
 ```
 
 ### NPX (No Installation)
 
 ```bash
-npx ai-agent-init init
+npx ai-stack-init init
 ```
 
 ## 🚀 Quick Start
@@ -40,7 +40,7 @@ npx ai-agent-init init
 Navigate to your project directory and run:
 
 ```bash
-npx ai-agent-init init
+npx ai-stack-init init
 ```
 
 This will:
@@ -52,7 +52,7 @@ This will:
 ### Create a New Project
 
 ```bash
-npx ai-agent-init init --template nextjs
+npx ai-stack-init init --template nextjs
 ```
 
 Available templates:
@@ -71,7 +71,7 @@ Available templates:
 #### `init` - Initialize AI Configuration
 
 ```bash
-ai-agent-init init [options]
+ai-stack-init init [options]
 ```
 
 **Options:**
@@ -81,13 +81,13 @@ ai-agent-init init [options]
 
 **Example:**
 ```bash
-ai-agent-init init --template react-vite
+ai-stack-init init --template react-vite
 ```
 
 #### `analyze` - Analyze Project
 
 ```bash
-ai-agent-init analyze [options]
+ai-stack-init analyze [options]
 ```
 
 Analyzes your project and generates a detailed report.
@@ -97,13 +97,13 @@ Analyzes your project and generates a detailed report.
 
 **Example:**
 ```bash
-ai-agent-init analyze --output analysis-report.md
+ai-stack-init analyze --output analysis-report.md
 ```
 
 #### `docs` - Generate Documentation
 
 ```bash
-ai-agent-init docs [options]
+ai-stack-init docs [options]
 ```
 
 Generates comprehensive project documentation.
@@ -113,7 +113,7 @@ Generates comprehensive project documentation.
 
 **Example:**
 ```bash
-ai-agent-init docs --force
+ai-stack-init docs --force
 ```
 
 ## 📁 Generated Files
@@ -179,7 +179,7 @@ You can customize the generated instructions by editing the config files after g
 Run the analysis command again to update the configuration based on code changes:
 
 ```bash
-ai-agent-init analyze
+ai-stack-init analyze
 ```
 
 ## 📋 Example Workflow
@@ -191,7 +191,7 @@ ai-agent-init analyze
 
 2. **Initialize AI Agent**
    ```bash
-   npx ai-agent-init init --template nextjs
+   npx ai-stack-init init --template nextjs
    ```
 
 3. **Review Generated Files**
@@ -204,8 +204,8 @@ ai-agent-init analyze
 
 5. **Update as Needed**
    ```bash
-   ai-agent-init analyze
-   ai-agent-init docs --force
+   ai-stack-init analyze
+   ai-stack-init docs --force
    ```
 
 ## 🎯 Supported Frameworks
@@ -255,8 +255,8 @@ MIT © [Your Name]
 ## 📞 Support
 
 - 📧 Email: your.email@example.com
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/ai-agent-init/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/ai-agent-init/discussions)
+- 🐛 Issues: [GitHub Issues](https://github.com/AhmadGill7/ai-stack-init/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/AhmadGill7/ai-stack-init/discussions)
 
 ## 🗺️ Roadmap
 

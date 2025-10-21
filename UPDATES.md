@@ -168,7 +168,7 @@ npm test
 # Link and test locally
 npm link
 cd /tmp && mkdir test && cd test
-ai-agent-init init
+ai-stack-init init
 
 # If all works, publish!
 npm login

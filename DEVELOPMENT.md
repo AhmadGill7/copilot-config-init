@@ -3,7 +3,7 @@
 ## Project Structure
 
 ```
-ai-agent-init/
+ai-stack-init/
 ├── src/
 │   ├── cli.ts                     # CLI entry point
 │   ├── index.ts                   # Main exports
@@ -41,8 +41,8 @@ ai-agent-init/
 
 ```bash
 # Clone the repository
-git clone https://github.com/ahmadgill7/ai-agent-init.git
-cd ai-agent-init
+git clone https://github.com/ahmadgill7/ai-stack-init.git
+cd ai-stack-init
 
 # Install dependencies
 npm install
@@ -71,7 +71,7 @@ npm test
 
 # Test locally
 npm link
-ai-agent-init init
+ai-stack-init init
 ```
 
 ## Architecture
@@ -182,14 +182,14 @@ npm link
 # Test in a sample project
 mkdir test-project
 cd test-project
-ai-agent-init init
+ai-stack-init init
 
 # Test specific commands
-ai-agent-init analyze
-ai-agent-init docs
+ai-stack-init analyze
+ai-stack-init docs
 
 # Unlink when done
-npm unlink -g ai-agent-init
+npm unlink -g ai-stack-init
 ```
 
 ### Unit Tests
@@ -275,7 +275,7 @@ npm install
 ```bash
 # Rebuild and relink
 npm run build
-npm unlink -g ai-agent-init
+npm unlink -g ai-stack-init
 npm link
 ```
 

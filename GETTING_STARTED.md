@@ -6,7 +6,7 @@ You now have a fully functional **AI Agent Project Assistant** npm package with 
 
 ### 🏗️ Project Structure
 ```
-ai-agent-init/
+ai-stack-init/
 ├── src/                   # TypeScript source code
 │   ├── cli.ts            # Main CLI entry point
 │   ├── commands/         # CLI commands (init, analyze, docs)
@@ -64,10 +64,10 @@ npm link
 # Test in a new directory
 mkdir test-project
 cd test-project
-ai-agent-init init
+ai-stack-init init
 
 # Or test with a template
-ai-agent-init init --template nextjs
+ai-stack-init init --template nextjs
 ```
 
 ### 2. Test Other Commands
@@ -75,10 +75,10 @@ ai-agent-init init --template nextjs
 ```bash
 # Analyze an existing project
 cd your-project
-ai-agent-init analyze
+ai-stack-init analyze
 
 # Generate documentation
-ai-agent-init docs
+ai-stack-init docs
 ```
 
 ### 3. Customize Before Publishing
@@ -86,7 +86,7 @@ ai-agent-init docs
 Before publishing to npm, update these files:
 
 1. **package.json**
-   - Change `name` if "ai-agent-init" is taken
+   - Change `name` if "ai-stack-init" is taken
    - Update `author`
    - Update `repository` URL
    - Update `license` if needed
@@ -107,7 +107,7 @@ npm login
 # Publish the package
 npm publish
 
-# Or for scoped packages (@username/ai-agent-init)
+# Or for scoped packages (@username/ai-stack-init)
 npm publish --access public
 ```
 
@@ -117,18 +117,18 @@ After publishing:
 
 ```bash
 # Anyone can use it with npx
-npx ai-agent-init init
+npx ai-stack-init init
 
 # Or install globally
-npm install -g ai-agent-init
-ai-agent-init init
+npm install -g ai-stack-init
+ai-stack-init init
 ```
 
 ## 🎯 How It Works
 
 ### Workflow Example
 
-1. **User runs:** `npx ai-agent-init init`
+1. **User runs:** `npx ai-stack-init init`
 
 2. **The tool:**
    - Detects if project exists or needs bootstrapping
@@ -152,7 +152,7 @@ ai-agent-init init
 ### Example 1: New React Project
 
 ```bash
-npx ai-agent-init init --template react-vite
+npx ai-stack-init init --template react-vite
 cd my-react-app
 code .  # Open in VS Code
 # GitHub Copilot now follows your project's standards!
@@ -162,7 +162,7 @@ code .  # Open in VS Code
 
 ```bash
 cd my-existing-project
-npx ai-agent-init init
+npx ai-stack-init init
 # Tool analyzes your code and generates instructions
 ```
 
@@ -170,8 +170,8 @@ npx ai-agent-init init
 
 ```bash
 # Made lots of changes? Re-analyze:
-ai-agent-init analyze --output report.md
-ai-agent-init docs --force
+ai-stack-init analyze --output report.md
+ai-stack-init docs --force
 ```
 
 ## 🛠️ Development Commands
@@ -237,9 +237,9 @@ Edit `src/analyzers/code-analyzer.ts` to detect:
 
 ### Package Name
 
-If `ai-agent-init` is taken on npm:
+If `ai-stack-init` is taken on npm:
 - Try variations: `ai-agent-setup`, `ai-assistant-init`, etc.
-- Use scoped package: `@yourusername/ai-agent-init`
+- Use scoped package: `@yourusername/ai-stack-init`
 - Update package.json and README accordingly
 
 ## 🎉 Success Metrics
@@ -280,7 +280,7 @@ You've built a production-ready npm package that will help developers get better
 npm link
 cd /tmp
 mkdir test && cd test
-ai-agent-init init --template nextjs
+ai-stack-init init --template nextjs
 ```
 
 If everything works, you're ready to publish! 🎉

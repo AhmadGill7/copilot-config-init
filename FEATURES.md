@@ -254,7 +254,7 @@ Automatically creates:
 
 ```bash
 # Initialize new project
-ai-agent-init init
+ai-stack-init init
 
 # Choose project type (React, Next.js, Express, etc.)
 # Choose package manager (pnpm, npm, yarn)

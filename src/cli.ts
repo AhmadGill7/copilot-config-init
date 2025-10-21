@@ -9,7 +9,7 @@ import { generateDocs } from './commands/docs';
 const program = new Command();
 
 program
-  .name('ai-agent-init')
+  .name('ai-stack-init')
   .description('AI Agent Project Assistant - Generate context-aware instructions for AI coding assistants')
   .version('1.0.0');
 

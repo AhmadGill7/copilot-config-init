@@ -10,7 +10,7 @@ Be respectful, inclusive, and constructive. We aim to foster a welcoming communi
 
 ### Reporting Bugs
 
-1. Check if the bug has already been reported in [Issues](https://github.com/yourusername/ai-agent-init/issues)
+1. Check if the bug has already been reported in [Issues](https://github.com/AhmadGill7/ai-stack-init/issues)
 2. Create a new issue with:
    - Clear title and description
    - Steps to reproduce
@@ -68,8 +68,8 @@ Be respectful, inclusive, and constructive. We aim to foster a welcoming communi
 
 ```bash
 # Clone your fork
-git clone https://github.com/yourusername/ai-agent-init.git
-cd ai-agent-init
+git clone https://github.com/AhmadGill7/ai-stack-init.git
+cd ai-stack-init
 
 # Install dependencies
 npm install
