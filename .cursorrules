@@ -1,0 +1,82 @@
+# Cursor AI Rules
+
+> **CRITICAL**: Read .github/ai-rulebook.md before responding to ANY request. Follow the mandatory response structure.
+
+## Context
+This is a Library/Package project using TypeScript, Jest Testing.
+
+## REQUIRED Response Format
+
+EVERY response must follow this structure:
+
+1. **📋 Planning Phase**
+   - Understand request
+   - Analyze context
+   - Define approach
+
+2. **✅ Task List**
+   - Numbered, specific tasks
+   - Include file paths
+   - Note dependencies
+   - Mark complexity
+
+3. **🔨 Execution Phase**
+   - Execute one task at a time
+   - Document each change
+   - Validate continuously
+
+4. **📊 Verification Phase**
+   - Run build/lint/tests
+   - Check quality
+   - Provide next steps
+
+See .github/ai-rulebook.md for detailed template.
+
+## Structure
+- All source code must be in the src/ directory
+- Documentation files go in the docs/ directory
+- Follow the existing directory structure for new files
+- Group related files together in feature-specific folders
+
+## Style
+- Use spaces for indentation (2 spaces)
+- Use single quotes for strings
+- Do not use semicolons
+- Keep lines under 100 characters
+- Use meaningful and descriptive names
+- One component/class per file
+- Extract complex logic into separate functions
+
+## Practices
+- Write clean, readable, and maintainable code
+- Follow SOLID principles
+- Use meaningful variable and function names
+- Keep functions small and focused (single responsibility)
+- Avoid deep nesting (max 3 levels)
+- Handle errors appropriately
+- Write self-documenting code
+- Refactor when necessary
+
+## Workflow Requirements
+- ✅ Create detailed task list before coding
+- ✅ Execute tasks sequentially, not parallel
+- ✅ Validate after each task completion
+- ✅ Document all changes made
+- ✅ Run quality checks before finishing
+- ✅ Provide clear next steps
+
+## Naming
+- Functions: camelCase
+- Classes: PascalCase
+- Variables: camelCase
+- Constants: UPPER_SNAKE_CASE
+- Files: kebab-case or PascalCase (for components)
+
+## Quality Gates
+Before marking any response complete:
+- [ ] All tasks in task list completed
+- [ ] Build passes without errors
+- [ ] Linting passes without warnings
+- [ ] Tests pass (if applicable)
+- [ ] Documentation updated
+- [ ] Next steps clearly defined

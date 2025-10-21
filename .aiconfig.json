@@ -1,0 +1,53 @@
+{
+  "project": {
+    "name": "Library/Package",
+    "type": "library",
+    "languages": [
+      "JavaScript",
+      "TypeScript"
+    ]
+  },
+  "structure": {
+    "rules": [
+      "All source code must be in the src/ directory",
+      "Documentation files go in the docs/ directory",
+      "Follow the existing directory structure for new files",
+      "Group related files together in feature-specific folders"
+    ],
+    "patterns": {
+      "hasSourceDir": true,
+      "hasTestDir": false,
+      "hasDocsDir": true,
+      "hasPublicDir": false,
+      "hasConfigDir": false
+    }
+  },
+  "codeStyle": {
+    "indentation": "spaces",
+    "indentSize": 2,
+    "quotes": "single",
+    "semicolons": false
+  },
+  "naming": {
+    "type": "camelCase",
+    "functions": "camelCase",
+    "classes": "PascalCase",
+    "variables": "camelCase"
+  },
+  "workflow": {
+    "taskBreakdown": true,
+    "incrementalDevelopment": true,
+    "testDrivenDevelopment": true,
+    "documentationFirst": false
+  },
+  "recommendations": [
+    "Add a dedicated directory for tests (e.g., \"tests\" or \"__tests__\")",
+    "Use spaces for indentation (2 spaces)",
+    "Use single quotes consistently",
+    "Avoid semicolons",
+    "Prefer functional components with hooks over class components",
+    "Use async/await for asynchronous operations",
+    "Follow consistent naming conventions throughout the codebase",
+    "Add JSDoc/TypeDoc comments for exported functions and classes"
+  ]
+}
